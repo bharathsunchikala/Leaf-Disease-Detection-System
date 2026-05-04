@@ -195,4 +195,4 @@ This project is available under the MIT License. See [LICENSE](LICENSE) for deta
 
 ## Maintainer
 
-Maintained by Roman.
+Maintained by Sunchikala Bharath Simha Rao.
